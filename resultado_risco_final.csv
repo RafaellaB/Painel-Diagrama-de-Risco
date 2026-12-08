@@ -1,4 +1,66 @@
 data,hora_ref,nomeEstacao,VP,AM,Nivel_Risco_Valor,Classificacao_Risco
+2026-12-07,23:00:00,Campina do Barreto,0.0,0.92,0.0,Baixo
+2026-12-07,23:00:00,Dois Irmãos,0.0,0.92,0.0,Baixo
+2026-12-07,22:00:00,Campina do Barreto,,0.63,,
+2026-12-07,22:00:00,Dois Irmãos,,0.63,,
+2026-12-07,21:00:00,Campina do Barreto,,0.41,,
+2026-12-07,21:00:00,Dois Irmãos,,0.41,,
+2026-12-07,20:00:00,Campina do Barreto,,0.68,,
+2026-12-07,20:00:00,Dois Irmãos,,0.68,,
+2026-12-07,19:00:00,Campina do Barreto,,0.95,,
+2026-12-07,19:00:00,Dois Irmãos,,0.95,,
+2026-12-07,18:00:00,Campina do Barreto,,1.22,,
+2026-12-07,18:00:00,Dois Irmãos,,1.22,,
+2026-12-07,17:00:00,Campina do Barreto,,1.49,,
+2026-12-07,17:00:00,Dois Irmãos,,1.49,,
+2026-12-07,16:00:00,Campina do Barreto,,1.75,,
+2026-12-07,16:00:00,Dois Irmãos,,1.75,,
+2026-12-07,15:00:00,Campina do Barreto,,2.02,,
+2026-12-07,15:00:00,Dois Irmãos,,2.02,,
+2026-12-07,14:00:00,Campina do Barreto,,2.02,,
+2026-12-07,14:00:00,Dois Irmãos,,2.02,,
+2026-12-07,13:00:00,Campina do Barreto,,1.75,,
+2026-12-07,13:00:00,Dois Irmãos,0.0,1.75,0.0,Baixo
+2026-12-07,13:00:00,RECIFE - APAC,0.0,1.75,0.0,Baixo
+2026-12-07,13:00:00,Torreão,0.0,1.75,0.0,Baixo
+2026-12-07,12:00:00,Campina do Barreto,0.0,1.47,0.0,Baixo
+2026-12-07,12:00:00,Dois Irmãos,0.0,1.47,0.0,Baixo
+2026-12-07,12:00:00,RECIFE - APAC,0.0,1.47,0.0,Baixo
+2026-12-07,11:00:00,Campina do Barreto,0.0,1.2,0.0,Baixo
+2026-12-07,11:00:00,Dois Irmãos,0.0,1.2,0.0,Baixo
+2026-12-07,11:00:00,RECIFE - APAC,0.0,1.2,0.0,Baixo
+2026-12-07,10:00:00,Campina do Barreto,0.0,0.92,0.0,Baixo
+2026-12-07,10:00:00,Dois Irmãos,0.0,0.92,0.0,Baixo
+2026-12-07,10:00:00,RECIFE - APAC,0.0,0.92,0.0,Baixo
+2026-12-07,09:00:00,Campina do Barreto,,0.65,,
+2026-12-07,09:00:00,Dois Irmãos,,0.65,,
+2026-12-07,09:00:00,RECIFE - APAC,,0.65,,
+2026-12-07,08:00:00,Campina do Barreto,,0.64,,
+2026-12-07,08:00:00,Dois Irmãos,,0.64,,
+2026-12-07,08:00:00,RECIFE - APAC,,0.64,,
+2026-12-07,07:00:00,Campina do Barreto,,0.9,,
+2026-12-07,07:00:00,Dois Irmãos,,0.9,,
+2026-12-07,07:00:00,RECIFE - APAC,,0.9,,
+2026-12-07,06:00:00,Campina do Barreto,,1.16,,
+2026-12-07,06:00:00,Dois Irmãos,,1.16,,
+2026-12-07,06:00:00,RECIFE - APAC,,1.16,,
+2026-12-07,05:00:00,Campina do Barreto,,1.41,,
+2026-12-07,05:00:00,Dois Irmãos,,1.41,,
+2026-12-07,05:00:00,RECIFE - APAC,,1.41,,
+2026-12-07,04:00:00,Campina do Barreto,,1.67,,
+2026-12-07,04:00:00,Dois Irmãos,,1.67,,
+2026-12-07,04:00:00,RECIFE - APAC,,1.67,,
+2026-12-07,03:00:00,Campina do Barreto,,1.93,,
+2026-12-07,03:00:00,Dois Irmãos,,1.93,,
+2026-12-07,03:00:00,RECIFE - APAC,,1.93,,
+2026-12-07,02:00:00,Campina do Barreto,,1.97,,
+2026-12-07,02:00:00,Dois Irmãos,,1.97,,
+2026-12-07,02:00:00,RECIFE - APAC,,1.97,,
+2026-12-07,01:00:00,Campina do Barreto,0.9845903256,1.69,1.66,Baixo
+2026-12-07,01:00:00,Dois Irmãos,1.4000000000000001,1.69,2.37,Baixo
+2026-12-07,01:00:00,RECIFE - APAC,2.74876,1.69,4.65,Baixo
+2026-12-07,00:00:00,Dois Irmãos,0.0,1.42,0.0,Baixo
+2026-12-07,00:00:00,RECIFE - APAC,0.0,1.42,0.0,Baixo
 2026-12-06,23:00:00,Dois Irmãos,2.74876,1.15,3.16,Baixo
 2026-12-06,23:00:00,RECIFE - APAC,0.0,1.15,0.0,Baixo
 2026-12-06,22:00:00,Dois Irmãos,,0.88,,
